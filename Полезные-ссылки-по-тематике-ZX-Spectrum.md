@@ -1,0 +1,1 @@
+[Антиотладочные приёмы в Sinclair Basic](https://habr.com/ru/post/103127/)
