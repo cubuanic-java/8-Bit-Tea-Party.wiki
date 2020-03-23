@@ -1,0 +1,1 @@
+![Hobbit keyboard. ZX Spectrum keyboard layout.](https://8bittea.party/assets/images/hobbit_keyboard.jpg)
