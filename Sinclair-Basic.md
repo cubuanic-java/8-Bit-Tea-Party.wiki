@@ -1,0 +1,1 @@
+#### [Тайники ZX Spectrum. 3.5 Функции](https://zxpress.ru/book_articles.php?id=1145)
