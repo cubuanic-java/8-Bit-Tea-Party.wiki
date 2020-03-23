@@ -1,5 +1,5 @@
 ## [Открыть в полный экран](https://8bittea.party/assets/images/vector-synthesis-pixels-12.png)
-![Hobbit keyboard. ZX Spectrum keyboard layout](https://8bittea.party/assets/images/vector-synthesis-pixels-12.png)
+![Клавиатура ZX Spectrum 48K. ZX Spectrum 48K Keyboard](https://8bittea.party/assets/images/zx_spectrum_48k_keyboard.jpg)
 ![Клавиши в Sinclair Basic](https://8bittea.party/assets/images/sinclair_basic_keys.png)
 
 ## Использование IBM PC-клавиатуры
