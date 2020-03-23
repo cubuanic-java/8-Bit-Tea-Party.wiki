@@ -1,3 +1,4 @@
+## [Открыть в полный экран](https://8bittea.party/assets/images/sinclair_basic_keys.png)
 ![Hobbit keyboard. ZX Spectrum keyboard layout](https://8bittea.party/assets/images/vector-synthesis-pixels-12.png)
 ![Клавиши в Sinclair Basic](https://8bittea.party/assets/images/sinclair_basic_keys.png)
 
