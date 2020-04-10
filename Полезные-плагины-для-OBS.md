@@ -2,9 +2,9 @@
 
 Отображает в OBS нажимаемые клавиши.
 
-В `C:\Program Files\obs-studio\obs-plugins\64bit\` копировать содержимое из `input-overlay.v4.8b.win32.64.zip\plugin\obs-plugins\64bit\`
+В `C:\Program Files\obs-studio\obs-plugins\64bit\` скопировать содержимое из `input-overlay.v4.8b.win32.64.zip\plugin\obs-plugins\64bit\`
 
-В `C:\Program Files\obs-studio\data\obs-plugins\` копировать **ПАПКУ** `input-overlay.v4.8b.win32.64.zip\plugin\data\obs-plugins\input-overlay`
+В `C:\Program Files\obs-studio\data\obs-plugins\` скопировать **ПАПКУ** `input-overlay.v4.8b.win32.64.zip\plugin\data\obs-plugins\input-overlay`
 
 В `C:\Program Files\obs-studio\data\obs-plugins\input-overlay\` распаковать архив `input-overlay.v4.8b.win32.64.zip\presets\presets\qwerty-arrows.zip` (это шаблон, его можно распаковать в любую удобную папку в любом месте).
 
