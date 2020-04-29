@@ -1,1 +1,2 @@
+#### [Раскладка клавиатуры ZX Spectrum](https://github.com/dreamy-cat/8-Bit-Tea-Party/wiki/%D0%A0%D0%B0%D1%81%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0-%D0%BA%D0%BB%D0%B0%D0%B2%D0%B8%D0%B0%D1%82%D1%83%D1%80%D1%8B-ZX-Spectrum-(ZX-Spectrum-Keyboard-Layout))
 #### [Тайники ZX Spectrum. 3.5 Функции](https://zxpress.ru/book_articles.php?id=1145)
