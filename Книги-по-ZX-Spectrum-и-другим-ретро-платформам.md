@@ -1,0 +1,4 @@
+#### Большая коллекция книг и журналов на разные темы, касающиеся Спектрума - [https://vtrd.in/book.htm](https://vtrd.in/book.htm)
+#### Библиотека бумажных книг и журналов для ZX Spectrum от ZXPress - [http://zxpress.ru/books.php](http://zxpress.ru/books.php)
+#### Бесплатные книги на английском для детей по программированию на ZX Spectrum, BBC Micro, Commodore VIC-20 и C64 и с обзором компьютерных технологий 80-х от издательства Usborne - https://usborne.com/browse-books/features/computer-and-coding-books/
+#### How to Write Spectrum Games by Jonathan Cauldwell - https://jonathan-cauldwell.itch.io/how-to-write-spectrum-games
