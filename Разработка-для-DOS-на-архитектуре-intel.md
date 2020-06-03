@@ -2,3 +2,4 @@
 #### Ассемблер NASM 2.14.02 для DOS - [https://www.nasm.us/pub/nasm/releasebuilds/2.14.02/dos/](https://www.nasm.us/pub/nasm/releasebuilds/2.14.02/dos/)
 #### Free Pascal 3.0.4 для DOS с расширителем защищённого режима GO32v2 - [https://sourceforge.net/projects/freepascal/files/DOS_Go32v2/3.0.4/](https://sourceforge.net/projects/freepascal/files/DOS_Go32v2/3.0.4/)
 #### DOSBox - эмулятор DOS на архитектуре i386 - [https://www.dosbox.com/download.php?main=1](https://www.dosbox.com/download.php?main=1)
+#### D-Fend Reloaded - графический интерфейс пользователя для DOSBox - [https://sourceforge.net/projects/dfendreloaded/](https://sourceforge.net/projects/dfendreloaded/)
