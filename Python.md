@@ -17,3 +17,7 @@
 ### Задачи по Python - [https://pythonworld.ru/osnovy/tasks.html](https://pythonworld.ru/osnovy/tasks.html)
 
 ### Discussion on Pythonworld.ru - [https://disqus.com/by/DmitriyM/](https://disqus.com/by/DmitriyM/)
+
+### Python2 vs Python3: различия синтаксиса - [https://pythonworld.ru/osnovy/python2-vs-python3-razlichiya-sintaksisa.html](https://pythonworld.ru/osnovy/python2-vs-python3-razlichiya-sintaksisa.html)
+
+### Using print() (the function version) in Python2.x - [https://stackoverflow.com/questions/12162629/using-print-the-function-version-in-python2-x](https://stackoverflow.com/questions/12162629/using-print-the-function-version-in-python2-x)
