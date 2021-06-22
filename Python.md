@@ -1,3 +1,5 @@
+### Удобный справочник по Питону. Сам автор позиционирует его, как книгу для новичков - [https://python.swaroopch.com/](https://python.swaroopch.com/), есть русская версия - [http://wombat.org.ua/AByteOfPython/frontpage.html](http://wombat.org.ua/AByteOfPython/frontpage.html). Всё распространяется свободно, можно скачать PDF.
+
 ### Практика программирования на Python - [http://cs.mipt.ru/python](http://cs.mipt.ru/python)
 
 ### Python IDE comparison - [https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python](https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python)
