@@ -1,0 +1,1 @@
+### Выразительный Javascript - [https://karmazzin.gitbook.io/eloquentjavascript_ru/](https://karmazzin.gitbook.io/eloquentjavascript_ru/) (английская версия - [https://eloquentjavascript.net/](https://eloquentjavascript.net/))
