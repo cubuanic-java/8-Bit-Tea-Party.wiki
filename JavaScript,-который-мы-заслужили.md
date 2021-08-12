@@ -1,0 +1,2 @@
+### JAVASCRIPT VISUAL REFERENCE - [http://www.jsvisually.com/D/JS_cheat_Sheet.pdf](http://www.jsvisually.com/D/JS_cheat_Sheet.pdf)
+### Learn JavaScript VISUALLY Interactive Trainer [http://jsvisually.com/interactive/#chapter1](http://jsvisually.com/interactive/#chapter1)
