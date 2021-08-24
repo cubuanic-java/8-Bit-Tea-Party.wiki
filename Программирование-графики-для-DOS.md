@@ -1,1 +1,1 @@
-### Michael Abrash's Graphics Programming Black Book - [https://github.com/jagregory/abrash-black-book](https://github.com/jagregory/abrash-black-book), [HTML version](https://www.jagregory.com/abrash-black-book/)
+### Michael Abrash's Graphics Programming Black Book - [https://github.com/jagregory/abrash-black-book](https://github.com/jagregory/abrash-black-book), [HTML version](https://www.jagregory.com/abrash-black-book/), [русская версия (машинный перевод)](https://translate.google.com/translate?sl=en&tl=ru&u=https://www.jagregory.com/abrash-black-book/)
