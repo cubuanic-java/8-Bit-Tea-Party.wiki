@@ -23,3 +23,5 @@
 #### [ZX-Forum №2](https://zxpress.ru/book.php?id=27)
 #### [Что может ZX Spectrum. Пособие для начинающих автоматизаторов](https://zxpress.ru/book.php?id=30)
 #### [Virtual TR-DOS коллекция утилит для PC](https://vtrd.in/pcutilz.php)
+#### [ZX Spectrum Graphics FAQ](https://hype.retroscene.org/blog/graphics/320.html)
+#### [Форматы файлов ZX Spectrum](https://zx.clan.su/forum/9-131-1)
