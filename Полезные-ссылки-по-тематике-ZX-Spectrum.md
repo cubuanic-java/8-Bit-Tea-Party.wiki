@@ -22,3 +22,4 @@
 #### [Справочник по системным программам для компьютера ZX Spectrum](https://zxpress.ru/book.php?id=21)
 #### [ZX-Forum №2](https://zxpress.ru/book.php?id=27)
 #### [Что может ZX Spectrum. Пособие для начинающих автоматизаторов](https://zxpress.ru/book.php?id=30)
+#### [Virtual TR-DOS коллекция утилит для PC](https://vtrd.in/pcutilz.php)
