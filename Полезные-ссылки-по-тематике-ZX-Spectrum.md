@@ -25,3 +25,4 @@
 #### [Virtual TR-DOS коллекция утилит для PC](https://vtrd.in/pcutilz.php)
 #### [ZX Spectrum Graphics FAQ](https://hype.retroscene.org/blog/graphics/320.html)
 #### [Форматы файлов ZX Spectrum](https://zx.clan.su/forum/9-131-1)
+#### [Современные способы работы с графикой](https://zx.clan.su/forum/9-90-1)
