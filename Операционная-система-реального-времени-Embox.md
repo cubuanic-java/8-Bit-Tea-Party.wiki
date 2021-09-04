@@ -1,0 +1,5 @@
+### [Essential toolbox for embedded development (Embox) Website](http://www.embox.rocks/)
+### [Embox Wiki](https://github.com/embox/embox/wiki)
+### [Embox Habr Blog](https://habr.com/ru/company/embox/blog/)
+### [Embox Docs](https://github.com/embox/embox-docs/releases)
+### [Андрей Терехов - Конфигурируемая ОС РВ Embox](https://math.spbu.ru/user/ant/All_articles/110_Terekhov_Embox_OSDAY.pdf)
