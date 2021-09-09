@@ -2,6 +2,8 @@
 
 ### Практика программирования на Python - [http://cs.mipt.ru/python](http://cs.mipt.ru/python)
 
+### [Getting started with Python Language](https://riptutorial.com/python)
+
 ### Python IDE comparison - [https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python](https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python)
 
 ### Как скомпилировать Python-код в .exe - [https://www.make-info.com/kak-skompilirovat-python-kod-v-exe](https://www.make-info.com/kak-skompilirovat-python-kod-v-exe)
