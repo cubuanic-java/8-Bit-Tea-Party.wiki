@@ -28,3 +28,5 @@
 #### [Форматы файлов ZX Spectrum](https://zx.clan.su/forum/9-131-1)
 #### [Современные способы работы с графикой](https://zx.clan.su/forum/9-90-1)
 #### [Компилятор Бейсика в быстрый машинный код Integer Compiler 48kb v2](https://worldofspectrum.org/archive/software/utilities/integer-compiler-softek)
+#### [Программирование - 3D на спектруме: вращение проволочного обьекта (без отсечения вышедших за экран линий)](https://zxpress.ru/article.php?id=11745)
+#### [Программирование - 3D на спектруме: быстрый метод обсчета вершин, вывод 3d объектов с заливкой](https://zxpress.ru/article.php?id=11766)
