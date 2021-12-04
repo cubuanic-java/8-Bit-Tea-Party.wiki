@@ -1,3 +1,4 @@
+#### [Стартовый набор для вхождения в разработку под ZX Spectrum](https://github.com/errorcalc/zx_starter_pack)
 #### [ZX Spectrum Graphics FAQ](https://hype.retroscene.org/blog/graphics/320.html)
 #### [ZX Spectrum/Pixel Art](https://chipwiki.ru/wiki/ZX_Spectrum/Pixel_Art)
 #### [Антиотладочные приёмы в Sinclair Basic](https://habr.com/ru/post/103127/)
