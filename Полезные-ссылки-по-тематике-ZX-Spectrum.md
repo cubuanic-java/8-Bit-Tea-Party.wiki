@@ -27,3 +27,4 @@
 #### [ZX Spectrum Graphics FAQ](https://hype.retroscene.org/blog/graphics/320.html)
 #### [Форматы файлов ZX Spectrum](https://zx.clan.su/forum/9-131-1)
 #### [Современные способы работы с графикой](https://zx.clan.su/forum/9-90-1)
+#### [Компилятор Бейсика в быстрый машинный код Integer Compiler 48kb v2](https://worldofspectrum.org/archive/software/utilities/integer-compiler-softek)
