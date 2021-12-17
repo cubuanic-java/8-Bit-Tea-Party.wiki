@@ -2,6 +2,8 @@
 
 ### Практика программирования на Python - [http://cs.mipt.ru/python](http://cs.mipt.ru/python)
 
+### [Comprehensive Python Cheatsheet](https://gto76.github.io/python-cheatsheet/)
+
 ### [Getting started with Python Language](https://riptutorial.com/python)
 
 ### Python IDE comparison - [https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python](https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python)
